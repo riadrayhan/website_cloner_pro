@@ -1,0 +1,32 @@
+
+Enhanced Website Cloner - Installation Instructions
+=================================================
+
+REQUIREMENTS:
+- Google Chrome browser must be installed on the system
+- Windows 10/11 (64-bit recommended)
+- Internet connection for website cloning
+
+INSTALLATION:
+1. Copy Enhanced-Website-Cloner.exe to any folder
+2. Run the executable (no installation required)
+
+USAGE:
+1. Enter the complete URL of the website you want to clone
+2. Choose an output directory where files will be saved
+3. Click "Start Cloning" to begin the process
+4. Wait for completion and use the preview options
+
+FEATURES:
+- Deep cloning of all website pages and internal links
+- Automatic download of images, CSS, JavaScript, and media files
+- ZIP archive creation for easy sharing and backup
+- Built-in preview server for testing cloned websites
+- Modern, user-friendly interface with dark/light themes
+
+TROUBLESHOOTING:
+- If Chrome-related errors occur, ensure Chrome browser is installed
+- For permission errors, run as administrator
+- Antivirus software may flag the executable - add to exceptions if needed
+
+Contact: Visit the project repository for support and updates
